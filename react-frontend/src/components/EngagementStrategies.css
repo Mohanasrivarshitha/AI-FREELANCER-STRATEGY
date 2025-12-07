@@ -1,0 +1,79 @@
+.engagement-strategies {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #ffffff;
+}
+
+.strategies-header {
+  padding: 24px 32px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.strategies-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 8px 0;
+}
+
+.strategies-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.strategies-tabs {
+  display: flex;
+  padding: 0 32px;
+  border-bottom: 1px solid #e5e5e5;
+  gap: 32px;
+}
+
+.strategy-tab {
+  background: none;
+  border: none;
+  padding: 16px 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+  font-family: 'Sora', sans-serif;
+}
+
+.strategy-tab:hover {
+  color: #1a1a1a;
+}
+
+.strategy-tab.active {
+  color: #1a1a1a;
+  border-bottom-color: #1a1a1a;
+}
+
+.strategies-content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.strategies-list {
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.empty-state {
+  padding: 48px 32px;
+  text-align: center;
+  color: #999;
+}
+
+.insights-content,
+.leads-content {
+  padding: 48px 32px;
+  text-align: center;
+  color: #999;
+}
+
