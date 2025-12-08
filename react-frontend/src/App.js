@@ -18,7 +18,7 @@ function App() {
       {
         id: 1,
         type: 'system',
-        text: "Hi! It's Sweet, your AI buyer connection-finder."
+        text: "Hi! I'm Scout, your AI buyer connection-finder."
       }
     ]);
     console.log('App component mounted');

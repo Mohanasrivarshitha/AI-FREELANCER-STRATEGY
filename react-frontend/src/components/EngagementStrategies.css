@@ -6,15 +6,16 @@
 }
 
 .strategies-header {
-  padding: 24px 32px;
-  border-bottom: 1px solid #e5e5e5;
+  padding: 20px 24px;
+  border-bottom: 1px solid rgba(15,23,36,0.04);
+  background: linear-gradient(90deg, rgba(255,255,255,0.6), rgba(255,255,255,0.4));
 }
 
 .strategies-title {
-  font-size: 24px;
-  font-weight: 600;
-  color: #1a1a1a;
-  margin: 0 0 8px 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 6px 0;
 }
 
 .strategies-subtitle {
@@ -25,21 +26,20 @@
 
 .strategies-tabs {
   display: flex;
-  padding: 0 32px;
-  border-bottom: 1px solid #e5e5e5;
-  gap: 32px;
+  padding: 8px 24px;
+  gap: 12px;
 }
 
 .strategy-tab {
   background: none;
   border: none;
-  padding: 16px 0;
+  padding: 10px 16px;
   font-size: 14px;
-  font-weight: 500;
-  color: #666;
+  font-weight: 600;
+  color: var(--muted);
   cursor: pointer;
-  border-bottom: 2px solid transparent;
-  transition: all 0.2s;
+  border-radius: 999px;
+  transition: all 0.15s;
   font-family: 'Sora', sans-serif;
 }
 
@@ -48,8 +48,8 @@
 }
 
 .strategy-tab.active {
-  color: #1a1a1a;
-  border-bottom-color: #1a1a1a;
+  color: var(--text);
+  background: linear-gradient(90deg, rgba(99,102,241,0.12), rgba(79,70,229,0.06));
 }
 
 .strategies-content {

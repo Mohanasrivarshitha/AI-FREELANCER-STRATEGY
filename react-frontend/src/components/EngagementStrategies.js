@@ -12,7 +12,7 @@ const EngagementStrategies = ({ strategies, activeTab, onTabChange }) => {
         <h2 className="strategies-title">Engagement Strategies</h2>
         {strategies.length > 0 && (
           <p className="strategies-subtitle">
-            Sweet has identified {strategies.length} common engagement strategies across {totalPosts} posts.
+            Scout has identified {strategies.length} common engagement strategies across {totalPosts} posts.
           </p>
         )}
       </div>
